@@ -1,0 +1,4214 @@
+{
+  "ok": false,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<section class=\"scene\" data-start=\"0\" data-track-index=\"0\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<section class=\"scene\" data-start=\"2.85\" data-track-index=\"1\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<section class=\"scene\" data-start=\"6.8\" data-track-index=\"2\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<section class=\"scene\" data-start=\"10.15\" data-track-index=\"3\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<section class=\"scene\" data-start=\"14\" data-track-index=\"4\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "studio_missing_editable_id",
+        "severity": "warning",
+        "message": "<section class=\"scene\" data-start=\"18.45\" data-track-index=\"5\"> has no id, so Studio cannot use a stable edit target for its timeline and canvas controls.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add a stable, human-readable id such as id=\"hero-title\" or id=\"scene-1-card\" to every timeline-visible element you want agents or Studio to edit."
+      },
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 9 matching img entries with the same source/start/duration.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section> is a timeline element that contains nested <img>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-output-2026-12-02-063645\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-reveal\" is 0.14s but its slot (data-duration) is 1.10s — the slot is shortened to the media length when rendered. Set data-duration to ~0.14s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "22",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-ui\" is 0.11s but its slot (data-duration) is 0.70s — the slot is shortened to the media length when rendered. Set data-duration to ~0.11s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "22",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"sfx-insight\" is 0.13s but its slot (data-duration) is 1.10s — the slot is shortened to the media length when rendered. Set data-duration to ~0.13s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "22",
+          "data-width": "1920",
+          "data-height": "1080"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": false,
+    "errorCount": 3,
+    "warningCount": 12,
+    "infoCount": 28,
+    "findings": [
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 14.45,
+        "selector": "div.report-totals > div:nth-of-type(1) > b:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 820.06,
+          "top": 512.16,
+          "right": 912.72,
+          "bottom": 532.05,
+          "width": 92.66,
+          "height": 19.89
+        },
+        "containerSelector": "div.chart-card",
+        "text": "GHS 6,480",
+        "fixHint": "Text is 93px x 20px inside 952px x 273px and overflows by up to 10px; increase the container height to at least ~283px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 797.19,
+          "top": 248.7,
+          "right": 1749.64,
+          "bottom": 522.1,
+          "width": 952.44,
+          "height": 273.4
+        },
+        "overflow": {
+          "bottom": 9.95
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 820.06,
+          "y": 512.16,
+          "width": 92.66,
+          "height": 19.89
+        },
+        "firstSeen": 14.3,
+        "lastSeen": 18.575,
+        "occurrences": 21,
+        "heldMs": 4274.999999999998,
+        "times": [
+          14.3,
+          14.36,
+          14.42,
+          14.45,
+          14.48,
+          14.605,
+          14.73,
+          14.82,
+          14.91,
+          15.245,
+          15.58,
+          16.15,
+          16.72,
+          17,
+          17.045,
+          17.37,
+          17.825,
+          18.28,
+          18.365,
+          18.45,
+          18.575
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 14.45,
+        "selector": "div.report-totals > div:nth-of-type(2) > b:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 1230.57,
+          "top": 512.16,
+          "right": 1317.35,
+          "bottom": 532.05,
+          "width": 86.78,
+          "height": 19.89
+        },
+        "containerSelector": "div.chart-card",
+        "text": "GHS 2,160",
+        "fixHint": "Text is 87px x 20px inside 952px x 273px and overflows by up to 10px; increase the container height to at least ~283px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 797.19,
+          "top": 248.7,
+          "right": 1749.64,
+          "bottom": 522.1,
+          "width": 952.44,
+          "height": 273.4
+        },
+        "overflow": {
+          "bottom": 9.95
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1230.57,
+          "y": 512.16,
+          "width": 86.78,
+          "height": 19.89
+        },
+        "firstSeen": 14.3,
+        "lastSeen": 18.575,
+        "occurrences": 21,
+        "heldMs": 4274.999999999998,
+        "times": [
+          14.3,
+          14.36,
+          14.42,
+          14.45,
+          14.48,
+          14.605,
+          14.73,
+          14.82,
+          14.91,
+          15.245,
+          15.58,
+          16.15,
+          16.72,
+          17,
+          17.045,
+          17.37,
+          17.825,
+          18.28,
+          18.365,
+          18.45,
+          18.575
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "error",
+        "time": 14.45,
+        "selector": "div.report-totals > div:nth-of-type(3) > b:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 1635.2,
+          "top": 512.16,
+          "right": 1726.77,
+          "bottom": 532.05,
+          "width": 91.57,
+          "height": 19.89
+        },
+        "containerSelector": "div.chart-card",
+        "text": "GHS 4,320",
+        "fixHint": "Text is 92px x 20px inside 952px x 273px and overflows by up to 10px; increase the container height to at least ~283px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 797.19,
+          "top": 248.7,
+          "right": 1749.64,
+          "bottom": 522.1,
+          "width": 952.44,
+          "height": 273.4
+        },
+        "overflow": {
+          "bottom": 9.95
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1635.2,
+          "y": 512.16,
+          "width": 91.57,
+          "height": 19.89
+        },
+        "firstSeen": 14.3,
+        "lastSeen": 18.575,
+        "occurrences": 21,
+        "heldMs": 4274.999999999998,
+        "times": [
+          14.3,
+          14.36,
+          14.42,
+          14.45,
+          14.48,
+          14.605,
+          14.73,
+          14.82,
+          14.91,
+          15.245,
+          15.58,
+          16.15,
+          16.72,
+          17,
+          17.045,
+          17.37,
+          17.825,
+          18.28,
+          18.365,
+          18.45,
+          18.575
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 1,
+        "selector": "div.hero-line",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 1797.55,
+          "top": 0,
+          "right": 2507.55,
+          "bottom": 4,
+          "width": 710,
+          "height": 4
+        },
+        "containerSelector": "section[data-start=\"0\"]",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 587.55
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1797.55,
+          "y": 0,
+          "width": 710,
+          "height": 4
+        },
+        "firstSeen": 1,
+        "lastSeen": 3.13,
+        "occurrences": 17,
+        "heldMs": 2130,
+        "times": [
+          1,
+          1.03,
+          1.18,
+          1.33,
+          1.375,
+          1.42,
+          1.51,
+          1.6,
+          2.165,
+          2.73,
+          2.79,
+          2.85,
+          2.94,
+          3.03,
+          3.07,
+          3.11,
+          3.13
+        ]
+      },
+      {
+        "code": "escaped_container",
+        "severity": "warning",
+        "time": 1,
+        "selector": "div.hero-line",
+        "message": "Positioned element renders far outside its offset parent — its coordinates were likely computed in a different frame (canvas/viewport pixels).",
+        "rect": {
+          "left": 1797.55,
+          "top": 0,
+          "right": 2507.55,
+          "bottom": 4,
+          "width": 710,
+          "height": 4
+        },
+        "containerSelector": "section[data-start=\"0\"]",
+        "text": "",
+        "fixHint": "Compute left/top in the offset parent's frame (subtract its rect), or mark intentional placement with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1797.55,
+          "y": 0,
+          "width": 710,
+          "height": 4
+        },
+        "firstSeen": 1,
+        "lastSeen": 3.13,
+        "occurrences": 17,
+        "heldMs": 2130,
+        "times": [
+          1,
+          1.03,
+          1.18,
+          1.33,
+          1.375,
+          1.42,
+          1.51,
+          1.6,
+          2.165,
+          2.73,
+          2.79,
+          2.85,
+          2.94,
+          3.03,
+          3.07,
+          3.11,
+          3.13
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 2.94,
+        "selector": "section[data-start=\"0\"] > div:nth-of-type(4)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 128.53,
+          "top": 1021.43,
+          "right": 273.88,
+          "bottom": 1035.45,
+          "width": 145.35,
+          "height": 14.02
+        },
+        "containerSelector": "[data-start=\"2.85\"] > div:nth-of-type(3)",
+        "text": "BUSINESS, IN FOCUS",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 128.53,
+          "y": 1021.43,
+          "width": 145.35,
+          "height": 14.02
+        },
+        "firstSeen": 2.94,
+        "lastSeen": 3.13,
+        "occurrences": 7,
+        "heldMs": 189.99999999999994,
+        "times": [
+          2.94,
+          3,
+          3.03,
+          3.07,
+          3.11,
+          3.125,
+          3.13
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 3.07,
+        "selector": "div.hero-name",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 116.24,
+          "top": 447.89,
+          "right": 327.43,
+          "bottom": 484.04,
+          "width": 211.19,
+          "height": 36.15
+        },
+        "containerSelector": "[data-start=\"2.85\"] > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "text": "CORELEDGER",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 116.24,
+          "y": 447.89,
+          "width": 211.19,
+          "height": 36.15
+        },
+        "firstSeen": 3.07,
+        "lastSeen": 3.13,
+        "occurrences": 4,
+        "heldMs": 60.00000000000006,
+        "times": [
+          3.07,
+          3.11,
+          3.125,
+          3.13
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 3.07,
+        "selector": "h1.hero-title",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 116.24,
+          "top": 516.17,
+          "right": 435,
+          "bottom": 709.19,
+          "width": 318.76,
+          "height": 193.02
+        },
+        "containerSelector": "[data-start=\"2.85\"] > div:nth-of-type(1) > p:nth-of-type(1)",
+        "text": "Clear records.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 116.24,
+          "y": 516.17,
+          "width": 318.76,
+          "height": 193.02
+        },
+        "firstSeen": 3.07,
+        "lastSeen": 3.13,
+        "occurrences": 4,
+        "heldMs": 60.00000000000006,
+        "times": [
+          3.07,
+          3.11,
+          3.125,
+          3.13
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 6.89,
+        "selector": "[data-start=\"2.85\"] > div:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 122.3,
+          "top": 1022.2,
+          "right": 306.07,
+          "bottom": 1036.24,
+          "width": 183.77,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"6.8\"] > div:nth-of-type(3)",
+        "text": "DEMO DATA THROUGHOUT",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 122.3,
+          "y": 1022.2,
+          "width": 183.77,
+          "height": 14.04
+        },
+        "firstSeen": 6.875,
+        "lastSeen": 6.99,
+        "occurrences": 4,
+        "heldMs": 115.00000000000021,
+        "times": [
+          6.875,
+          6.89,
+          6.98,
+          6.99
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 10.24,
+        "selector": "[data-start=\"6.8\"] > div:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 120.47,
+          "top": 1022.44,
+          "right": 304.34,
+          "bottom": 1036.48,
+          "width": 183.87,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"10.15\"] > div:nth-of-type(3)",
+        "text": "DEMO DATA THROUGHOUT",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 120.47,
+          "y": 1022.44,
+          "width": 183.87,
+          "height": 14.04
+        },
+        "firstSeen": 10.24,
+        "lastSeen": 10.33,
+        "occurrences": 3,
+        "heldMs": 89.99999999999986,
+        "times": [
+          10.24,
+          10.25,
+          10.33
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 14.09,
+        "selector": "[data-start=\"10.15\"] > div:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 129.31,
+          "top": 1021.34,
+          "right": 312.75,
+          "bottom": 1035.35,
+          "width": 183.44,
+          "height": 14.01
+        },
+        "containerSelector": "[data-start=\"14\"] > div:nth-of-type(3)",
+        "text": "DEMO DATA THROUGHOUT",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 129.31,
+          "y": 1021.34,
+          "width": 183.44,
+          "height": 14.01
+        },
+        "firstSeen": 14.09,
+        "lastSeen": 14.28,
+        "occurrences": 7,
+        "heldMs": 189.9999999999995,
+        "times": [
+          14.09,
+          14.125,
+          14.18,
+          14.22,
+          14.25,
+          14.26,
+          14.28
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 14.26,
+        "selector": "[data-start=\"10.15\"] > div:nth-of-type(1) > div:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 123.78,
+          "top": 356.15,
+          "right": 404.47,
+          "bottom": 376.25,
+          "width": 280.69,
+          "height": 20.1
+        },
+        "containerSelector": "[data-start=\"14\"] > div:nth-of-type(1) > div:nth-of-type(1)",
+        "text": "03 / DAILY OPERATIONS",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 123.78,
+          "y": 356.15,
+          "width": 280.69,
+          "height": 20.1
+        },
+        "firstSeen": 14.25,
+        "lastSeen": 14.28,
+        "occurrences": 3,
+        "heldMs": 29.99999999999936,
+        "times": [
+          14.25,
+          14.26,
+          14.28
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 14.26,
+        "selector": "[data-start=\"10.15\"] > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 123.78,
+          "top": 394.34,
+          "right": 582.08,
+          "bottom": 543.67,
+          "width": 458.3,
+          "height": 149.33
+        },
+        "containerSelector": "[data-start=\"14\"] > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "text": "Every sale. Every expense.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 123.78,
+          "y": 394.34,
+          "width": 458.3,
+          "height": 149.33
+        },
+        "firstSeen": 14.25,
+        "lastSeen": 14.28,
+        "occurrences": 3,
+        "heldMs": 29.99999999999936,
+        "times": [
+          14.25,
+          14.26,
+          14.28
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 14.26,
+        "selector": "[data-start=\"10.15\"] > div:nth-of-type(1) > p:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 123.78,
+          "top": 563.39,
+          "right": 596.72,
+          "bottom": 625.03,
+          "width": 472.94,
+          "height": 61.64
+        },
+        "containerSelector": "[data-start=\"14\"] > div:nth-of-type(1) > p:nth-of-type(1)",
+        "text": "Record a payment, log a cost, and keep the day's income in view.",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 123.78,
+          "y": 563.39,
+          "width": 472.94,
+          "height": 61.64
+        },
+        "firstSeen": 14.25,
+        "lastSeen": 14.28,
+        "occurrences": 3,
+        "heldMs": 29.99999999999936,
+        "times": [
+          14.25,
+          14.26,
+          14.28
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 14.26,
+        "selector": "[data-start=\"10.15\"] > div:nth-of-type(1) > div:nth-of-type(3)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 180.05,
+          "top": 690.69,
+          "right": 384.92,
+          "bottom": 714.8,
+          "width": 204.87,
+          "height": 24.11
+        },
+        "containerSelector": "[data-start=\"14\"] > div:nth-of-type(1) > div:nth-of-type(3)",
+        "text": "Cash · MoMo · Credit",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 180.05,
+          "y": 690.69,
+          "width": 204.87,
+          "height": 24.11
+        },
+        "firstSeen": 14.25,
+        "lastSeen": 14.28,
+        "occurrences": 3,
+        "heldMs": 29.99999999999936,
+        "times": [
+          14.25,
+          14.26,
+          14.28
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 0.62,
+        "selector": "div.hero-screen",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 995.08,
+          "top": 56.1,
+          "right": 1939.15,
+          "bottom": 764.89,
+          "width": 944.07,
+          "height": 708.78
+        },
+        "containerSelector": "section[data-start=\"0\"]",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1080,
+          "width": 1920,
+          "height": 1080
+        },
+        "overflow": {
+          "right": 19.15
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 995.08,
+          "y": 56.1,
+          "width": 944.07,
+          "height": 708.78
+        },
+        "firstSeen": 0.62,
+        "lastSeen": 0.62,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          0.62
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "[data-start=\"14\"] > div:nth-of-type(1) > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 132.32,
+          "top": 356.57,
+          "right": 350.16,
+          "bottom": 376.62,
+          "width": 217.84,
+          "height": 20.05
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "04 / REPORTS & AI",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 132.32,
+          "y": 356.57,
+          "width": 217.84,
+          "height": 20.05
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "[data-start=\"14\"] > div:nth-of-type(1) > h2:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 132.32,
+          "top": 394.67,
+          "right": 632.49,
+          "bottom": 543.67,
+          "width": 500.17,
+          "height": 149
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "See the storyin your numbers.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 132.32,
+          "y": 394.67,
+          "width": 500.17,
+          "height": 149
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "[data-start=\"14\"] > div:nth-of-type(1) > p:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 132.32,
+          "top": 563.34,
+          "right": 554.81,
+          "bottom": 624.84,
+          "width": 422.49,
+          "height": 61.5
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Weekly income, top categories and AI-generated business insights.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 132.32,
+          "y": 563.34,
+          "width": 422.49,
+          "height": 61.5
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "[data-start=\"14\"] > div:nth-of-type(1) > div:nth-of-type(3)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 188.46,
+          "top": 690.34,
+          "right": 374.07,
+          "bottom": 714.4,
+          "width": 185.6,
+          "height": 24.06
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Reports · AI Insight",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 188.46,
+          "y": 690.34,
+          "width": 185.6,
+          "height": 24.06
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.report-title",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 775.93,
+          "top": 181.1,
+          "right": 869.73,
+          "bottom": 210.18,
+          "width": 93.8,
+          "height": 29.07
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Reports",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 775.93,
+          "y": 181.1,
+          "width": 93.8,
+          "height": 29.07
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.report-head > div:nth-of-type(1) > div:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 775.93,
+          "top": 215.19,
+          "right": 1018.06,
+          "bottom": 231.23,
+          "width": 242.14,
+          "height": 16.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Weekly business activity • DEMO DATA",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 775.93,
+          "y": 215.19,
+          "width": 242.14,
+          "height": 16.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.range",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1670.44,
+          "top": 198.65,
+          "right": 1721.29,
+          "bottom": 213.69,
+          "width": 50.85,
+          "height": 15.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "WEEKLY",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1670.44,
+          "y": 198.65,
+          "width": 50.85,
+          "height": 15.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.chart-title",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 798.99,
+          "top": 265.31,
+          "right": 951.93,
+          "bottom": 285.36,
+          "width": 152.94,
+          "height": 20.05
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Daily Income (GHS)",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 798.99,
+          "y": 265.31,
+          "width": 152.94,
+          "height": 20.05
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.chart > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 878.51,
+          "top": 460.8,
+          "right": 901.6,
+          "bottom": 474.84,
+          "width": 23.09,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Mon",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 878.51,
+          "y": 460.8,
+          "width": 23.09,
+          "height": 14.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.chart > div:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1002.45,
+          "top": 460.8,
+          "right": 1021.71,
+          "bottom": 474.84,
+          "width": 19.27,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Tue",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1002.45,
+          "y": 460.8,
+          "width": 19.27,
+          "height": 14.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.chart > div:nth-of-type(3)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1122.34,
+          "top": 460.8,
+          "right": 1145.84,
+          "bottom": 474.84,
+          "width": 23.5,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Wed",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1122.34,
+          "y": 460.8,
+          "width": 23.5,
+          "height": 14.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.chart > div:nth-of-type(4)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1246.02,
+          "top": 460.8,
+          "right": 1266.18,
+          "bottom": 474.84,
+          "width": 20.16,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Thu",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1246.02,
+          "y": 460.8,
+          "width": 20.16,
+          "height": 14.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.chart > div:nth-of-type(5)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1371.57,
+          "top": 460.8,
+          "right": 1384.7,
+          "bottom": 474.84,
+          "width": 13.13,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Fri",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1371.57,
+          "y": 460.8,
+          "width": 13.13,
+          "height": 14.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.chart > div:nth-of-type(6)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1491.71,
+          "top": 460.8,
+          "right": 1508.6,
+          "bottom": 474.84,
+          "width": 16.89,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Sat",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1491.71,
+          "y": 460.8,
+          "width": 16.89,
+          "height": 14.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.chart > div:nth-of-type(7)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1612.11,
+          "top": 460.8,
+          "right": 1632.22,
+          "bottom": 474.84,
+          "width": 20.11,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Sun",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1612.11,
+          "y": 460.8,
+          "width": 20.11,
+          "height": 14.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.report-totals > div:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 798.99,
+          "top": 491.88,
+          "right": 837.66,
+          "bottom": 506.92,
+          "width": 38.67,
+          "height": 15.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "SALES",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 798.99,
+          "y": 491.88,
+          "width": 38.67,
+          "height": 15.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.report-totals > div:nth-of-type(1) > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 798.99,
+          "top": 511.93,
+          "right": 892.42,
+          "bottom": 531.98,
+          "width": 93.44,
+          "height": 20.05
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "GHS 6,480",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 798.99,
+          "y": 511.93,
+          "width": 93.44,
+          "height": 20.05
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.report-totals > div:nth-of-type(2)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1212.92,
+          "top": 491.88,
+          "right": 1276.46,
+          "bottom": 506.92,
+          "width": 63.53,
+          "height": 15.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "EXPENSES",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1212.92,
+          "y": 491.88,
+          "width": 63.53,
+          "height": 15.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.report-totals > div:nth-of-type(2) > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1212.92,
+          "top": 511.93,
+          "right": 1300.42,
+          "bottom": 531.98,
+          "width": 87.5,
+          "height": 20.05
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "GHS 2,160",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1212.92,
+          "y": 511.93,
+          "width": 87.5,
+          "height": 20.05
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.report-totals > div:nth-of-type(3)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1620.93,
+          "top": 491.88,
+          "right": 1670.16,
+          "bottom": 506.92,
+          "width": 49.23,
+          "height": 15.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "INCOME",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1620.93,
+          "y": 491.88,
+          "width": 49.23,
+          "height": 15.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.report-totals > div:nth-of-type(3) > b:nth-of-type(1)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1620.93,
+          "top": 511.93,
+          "right": 1713.27,
+          "bottom": 531.98,
+          "width": 92.34,
+          "height": 20.05
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "GHS 4,320",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1620.93,
+          "y": 511.93,
+          "width": 92.34,
+          "height": 20.05
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.insight-head",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 825.19,
+          "top": 559.05,
+          "right": 900.71,
+          "bottom": 579.1,
+          "width": 75.52,
+          "height": 20.05
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "AI Insight",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 825.19,
+          "y": 559.05,
+          "width": 75.52,
+          "height": 20.05
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "span.spark",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 797.98,
+          "top": 558.04,
+          "right": 815.17,
+          "bottom": 583.11,
+          "width": 17.18,
+          "height": 25.06
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "✦",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 797.98,
+          "y": 558.04,
+          "width": 17.18,
+          "height": 25.06
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "span.demo",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 1631.99,
+          "top": 562.05,
+          "right": 1714.27,
+          "bottom": 576.09,
+          "width": 82.28,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "DEMO DATA",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1631.99,
+          "y": 562.05,
+          "width": 82.28,
+          "height": 14.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.insight-copy",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 797.98,
+          "top": 595.14,
+          "right": 1610.4,
+          "bottom": 615.19,
+          "width": 812.42,
+          "height": 20.05
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "Drinks led sales this week. Consider stocking extra before your busiest day to capture more demand.",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 797.98,
+          "y": 595.14,
+          "width": 812.42,
+          "height": 20.05
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "div.insight-meta",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 797.98,
+          "top": 629.38,
+          "right": 1014.81,
+          "bottom": 643.41,
+          "width": 216.82,
+          "height": 14.03
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "SAMPLE AI-GENERATED SUMMARY",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 797.98,
+          "y": 629.38,
+          "width": 216.82,
+          "height": 14.03
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      },
+      {
+        "code": "text_occluded",
+        "severity": "info",
+        "time": 18.575,
+        "selector": "[data-start=\"14\"] > div:nth-of-type(3)",
+        "message": "Text is hidden beneath an opaque element.",
+        "rect": {
+          "left": 122.3,
+          "top": 1022.2,
+          "right": 371.48,
+          "bottom": 1036.24,
+          "width": 249.18,
+          "height": 14.04
+        },
+        "containerSelector": "[data-start=\"18.45\"]",
+        "text": "ILLUSTRATIVE REPORT & SUMMARY",
+        "fixHint": "Give the text its own zone, raise its stacking order above the covering element, or mark intentional layering with data-layout-allow-occlusion.",
+        "coveredFraction": 1,
+        "lifetime": {
+          "start": 14,
+          "end": 18.7
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 122.3,
+          "y": 1022.2,
+          "width": 249.18,
+          "height": 14.04
+        },
+        "firstSeen": 18.575,
+        "lastSeen": 18.575,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.575
+        ]
+      }
+    ],
+    "duration": 22,
+    "samples": [
+      0,
+      0.09,
+      0.18,
+      0.28,
+      0.38,
+      0.43,
+      0.48,
+      0.5,
+      0.52,
+      0.57,
+      0.62,
+      0.825,
+      1,
+      1.03,
+      1.18,
+      1.33,
+      1.375,
+      1.42,
+      1.51,
+      1.6,
+      2.165,
+      2.73,
+      2.79,
+      2.85,
+      2.94,
+      3.03,
+      3.07,
+      3.11,
+      3.13,
+      3.15,
+      3.24,
+      3.33,
+      3.455,
+      3.58,
+      3.67,
+      3.76,
+      4,
+      5.17,
+      6.58,
+      6.69,
+      6.8,
+      6.89,
+      6.98,
+      6.99,
+      7,
+      7.03,
+      7.06,
+      7.17,
+      7.28,
+      7.405,
+      7.53,
+      7.62,
+      7.71,
+      8,
+      8.82,
+      9.93,
+      10.04,
+      10.15,
+      10.24,
+      10.33,
+      10.34,
+      10.35,
+      10.38,
+      10.41,
+      10.52,
+      10.63,
+      10.755,
+      10.88,
+      10.97,
+      11.06,
+      12,
+      12.47,
+      13.88,
+      13.94,
+      14,
+      14.09,
+      14.18,
+      14.22,
+      14.26,
+      14.28,
+      14.3,
+      14.36,
+      14.42,
+      14.45,
+      14.48,
+      14.605,
+      14.73,
+      14.82,
+      14.91,
+      15.245,
+      15.58,
+      16.15,
+      16.72,
+      17,
+      17.045,
+      17.37,
+      17.825,
+      18.28,
+      18.365,
+      18.45,
+      18.575,
+      18.7,
+      18.72,
+      18.74,
+      18.835,
+      18.93,
+      19.035,
+      19.14,
+      19.28,
+      19.42,
+      19.75,
+      20,
+      20.08,
+      21.04,
+      22
+    ],
+    "transitionSamples": [
+      0,
+      0.09,
+      0.18,
+      0.28,
+      0.38,
+      0.43,
+      0.48,
+      0.5,
+      0.52,
+      0.57,
+      0.62,
+      0.825,
+      1.03,
+      1.18,
+      1.33,
+      1.375,
+      1.42,
+      1.51,
+      1.6,
+      2.165,
+      2.73,
+      2.79,
+      2.85,
+      2.94,
+      3.03,
+      3.07,
+      3.11,
+      3.13,
+      3.15,
+      3.24,
+      3.33,
+      3.455,
+      3.58,
+      3.67,
+      3.76,
+      5.17,
+      6.58,
+      6.69,
+      6.8,
+      6.89,
+      6.98,
+      6.99,
+      7,
+      7.03,
+      7.06,
+      7.17,
+      7.28,
+      7.405,
+      7.53,
+      7.62,
+      7.71,
+      8.82,
+      9.93,
+      10.04,
+      10.15,
+      10.24,
+      10.33,
+      10.34,
+      10.35,
+      10.38,
+      10.41,
+      10.52,
+      10.63,
+      10.755,
+      10.88,
+      10.97,
+      11.06,
+      12.47,
+      13.88,
+      13.94,
+      14,
+      14.09,
+      14.18,
+      14.22,
+      14.26,
+      14.28,
+      14.3,
+      14.36,
+      14.42,
+      14.45,
+      14.48,
+      14.605,
+      14.73,
+      14.82,
+      14.91,
+      15.245,
+      15.58,
+      16.15,
+      16.72,
+      17.045,
+      17.37,
+      17.825,
+      18.28,
+      18.365,
+      18.45,
+      18.575,
+      18.7,
+      18.72,
+      18.74,
+      18.835,
+      18.93,
+      19.035,
+      19.14,
+      19.28,
+      19.42,
+      19.75,
+      20.08,
+      21.04,
+      22
+    ],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 43,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 36,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.69:1; WCAG AA requires 3:1.",
+        "text": "Good morning",
+        "fg": "rgb(27,46,74)",
+        "bg": "rgb(67,81,100)",
+        "ratio": 1.69,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(150,159,172)",
+        "large": true,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 981.1001586914062,
+          "y": 183.311279296875,
+          "width": 823.9082641601562,
+          "height": 90.35504150390625
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.8:1; WCAG AA requires 4.5:1.",
+        "text": "Adom Provisions • Demo dashboard",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(68,83,103)",
+        "ratio": 1.8,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(190,197,206)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 981.4876098632812,
+          "y": 220.85919189453125,
+          "width": 824.4424438476562,
+          "height": 72.15115356445312
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.85:1; WCAG AA requires 4.5:1.",
+        "text": "Today's Sales",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(65,81,105)",
+        "ratio": 1.85,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(188,194,205)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1001.4137573242188,
+          "y": 303.9466552734375,
+          "width": 336.78314208984375,
+          "height": 34.118133544921875
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.72:1; WCAG AA requires 3:1.",
+        "text": "GHS 1,240",
+        "fg": "rgb(27,46,74)",
+        "bg": "rgb(67,82,105)",
+        "ratio": 1.72,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(152,161,173)",
+        "large": true,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1001.7086791992188,
+          "y": 328.73046875,
+          "width": 337.58050537109375,
+          "height": 51.1717529296875
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.58:1; WCAG AA requires 4.5:1.",
+        "text": "Today's Expenses",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(75,91,114)",
+        "ratio": 1.58,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(204,209,217)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1391.4632568359375,
+          "y": 277.0514221191406,
+          "width": 394.9573974609375,
+          "height": 38.69110107421875
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.07:1; WCAG AA requires 3:1.",
+        "text": "GHS 380",
+        "fg": "rgb(27,46,74)",
+        "bg": "rgb(78,94,117)",
+        "ratio": 2.07,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(169,176,187)",
+        "large": true,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1392.1220703125,
+          "y": 303.9335021972656,
+          "width": 396.2418212890625,
+          "height": 56.95111083984375
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.66:1; WCAG AA requires 4.5:1.",
+        "text": "Daily Target",
+        "fg": "rgb(27,46,74)",
+        "bg": "rgb(63,80,103)",
+        "ratio": 1.66,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(187,193,201)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 999.3948364257812,
+          "y": 429.5540466308594,
+          "width": 71.65008544921875,
+          "height": 18.59539794921875
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.23:1; WCAG AA requires 4.5:1.",
+        "text": "GHS 1,240 / 1,700",
+        "fg": "rgb(27,46,74)",
+        "bg": "rgb(83,99,122)",
+        "ratio": 2.23,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(219,222,227)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1654.321044921875,
+          "y": 402.21148681640625,
+          "width": 137.209228515625,
+          "height": 23.17742919921875
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.45:1; WCAG AA requires 4.5:1.",
+        "text": "73% • GHS 460 to go",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(80,97,121)",
+        "ratio": 1.45,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(214,218,225)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 999.9601440429688,
+          "y": 454.3220520019531,
+          "width": 793.5744018554688,
+          "height": 36.8944091796875
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.13:1; WCAG AA requires 4.5:1.",
+        "text": "Recent Transactions",
+        "fg": "rgb(27,46,74)",
+        "bg": "rgb(79,96,120)",
+        "ratio": 2.13,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(214,217,222)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1000.68115234375,
+          "y": 520.8185424804688,
+          "width": 795.697265625,
+          "height": 31.47320556640625
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.67:1; WCAG AA requires 4.5:1.",
+        "text": "Shop sale · Cash",
+        "fg": "rgb(27,46,74)",
+        "bg": "rgb(63,80,104)",
+        "ratio": 1.67,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(187,193,201)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1001.1317749023438,
+          "y": 569.3209838867188,
+          "width": 89.32904052734375,
+          "height": 15.964599609375
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1:1; WCAG AA requires 4.5:1.",
+        "text": "+GHS 120.00",
+        "fg": "rgb(31,111,92)",
+        "bg": "rgb(83,100,122)",
+        "ratio": 1,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(209,226,222)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1701.4013671875,
+          "y": 562.3977661132812,
+          "width": 96.5142822265625,
+          "height": 18.18621826171875
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.67:1; WCAG AA requires 4.5:1.",
+        "text": "Stock delivery · Transport",
+        "fg": "rgb(27,46,74)",
+        "bg": "rgb(64,80,104)",
+        "ratio": 1.67,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(187,193,201)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(3) > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1001.5953369140625,
+          "y": 606.693359375,
+          "width": 138.7470703125,
+          "height": 15.55853271484375
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.13:1; WCAG AA requires 4.5:1.",
+        "text": "−GHS 45.00",
+        "fg": "rgb(181,66,58)",
+        "bg": "rgb(82,98,121)",
+        "ratio": 1.13,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(239,214,213)",
+        "large": false,
+        "selector": "div > section:nth-of-type(1) > div:nth-of-type(1) > div > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(3) > span:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1709.31298828125,
+          "y": 605.1957397460938,
+          "width": 90.3201904296875,
+          "height": 17.59478759765625
+        },
+        "time": 3.13,
+        "times": [
+          3.13
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.18:1; WCAG AA requires 4.5:1.",
+        "text": "Stock on hand • DEMO DATA",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(222,220,212)",
+        "ratio": 3.18,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(86,98,116)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 812.5053100585938,
+          "y": 300.4300842285156,
+          "width": 919.7354125976562,
+          "height": 27.22711181640625
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.56:1; WCAG AA requires 4.5:1.",
+        "text": "Total Items",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(230,232,236)",
+        "ratio": 3.56,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(92,105,124)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > small",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 830.24267578125,
+          "y": 357.2555236816406,
+          "width": 229.146728515625,
+          "height": 13.984771728515625
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.59:1; WCAG AA requires 4.5:1.",
+        "text": "Low Stock",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(231,233,236)",
+        "ratio": 3.59,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(93,106,125)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > small",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1104.23974609375,
+          "y": 354.43157958984375,
+          "width": 236.200927734375,
+          "height": 14.233856201171875
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.11:1; WCAG AA requires 3:1.",
+        "text": "3",
+        "fg": "rgb(217,148,10)",
+        "bg": "rgb(231,233,236)",
+        "ratio": 2.11,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(180,122,8)",
+        "large": true,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > strong",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1104.137939453125,
+          "y": 373.45562744140625,
+          "width": 236.290283203125,
+          "height": 26.853912353515625
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.59:1; WCAG AA requires 4.5:1.",
+        "text": "Stock Value",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(231,233,237)",
+        "ratio": 3.59,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(93,106,125)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3) > small",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1386.72705078125,
+          "y": 350.6617736816406,
+          "width": 328.9423828125,
+          "height": 15.349029541015625
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.56:1; WCAG AA requires 4.5:1.",
+        "text": "Groceries · GHS 32.00 / unit",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(230,232,236)",
+        "ratio": 3.56,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(92,105,124)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > span:nth-of-type(1) > small",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 828.4025268554688,
+          "y": 500.10284423828125,
+          "width": 152.93487548828125,
+          "height": 14.98492431640625
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.56:1; WCAG AA requires 4.5:1.",
+        "text": "LOW STOCK",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(217,148,10)",
+        "ratio": 2.56,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(57,57,57)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(2) > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1621.180908203125,
+          "y": 482.0990295410156,
+          "width": 92.898681640625,
+          "height": 28.829071044921875
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.56:1; WCAG AA requires 4.5:1.",
+        "text": "Groceries · GHS 95.00 / bag",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(230,232,236)",
+        "ratio": 3.56,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(92,105,124)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > span:nth-of-type(1) > small",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 828.0635375976562,
+          "y": 555.149658203125,
+          "width": 153.068603515625,
+          "height": 14.91937255859375
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.56:1; WCAG AA requires 4.5:1.",
+        "text": "LOW STOCK",
+        "fg": "rgb(255,255,255)",
+        "bg": "rgb(217,148,10)",
+        "ratio": 2.56,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(57,57,57)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3) > span:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1621.316650390625,
+          "y": 539.4869995117188,
+          "width": 92.95703125,
+          "height": 28.72076416015625
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.56:1; WCAG AA requires 4.5:1.",
+        "text": "Groceries · GHS 18.00 / unit",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(230,232,235)",
+        "ratio": 3.56,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(92,105,124)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(4) > span:nth-of-type(1) > small",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 827.72412109375,
+          "y": 609.9243774414062,
+          "width": 150.49627685546875,
+          "height": 15.39154052734375
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.56:1; WCAG AA requires 4.5:1.",
+        "text": "Drinks · GHS 14.00 / unit",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(230,232,235)",
+        "ratio": 3.56,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(92,105,124)",
+        "large": false,
+        "selector": "div > section:nth-of-type(3) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(5) > span:nth-of-type(1) > small",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 827.3843383789062,
+          "y": 664.7640380859375,
+          "width": 132.4207763671875,
+          "height": 15.7281494140625
+        },
+        "time": 10.15,
+        "times": [
+          10.15
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 3.53:1; WCAG AA requires 4.5:1.",
+        "text": "Weekly business activity • DEMO DATA",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(235,231,220)",
+        "ratio": 3.53,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(92,105,124)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 786.3414916992188,
+          "y": 216.32400512695312,
+          "width": 241.28973388671875,
+          "height": 15.9840087890625
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "Mon",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,246)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 872.598876953125,
+          "y": 302.2380065917969,
+          "width": 54.94500732421875,
+          "height": 172.82699584960938
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "Tue",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,246)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 994.1959228515625,
+          "y": 302.2380065917969,
+          "width": 54.9449462890625,
+          "height": 172.82699584960938
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "Wed",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,247)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1115.77734375,
+          "y": 302.2380065917969,
+          "width": 54.945068359375,
+          "height": 172.82699584960938
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "Thu",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,247)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(4)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1237.3743896484375,
+          "y": 302.2380065917969,
+          "width": 54.9449462890625,
+          "height": 172.82699584960938
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "Fri",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,247)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(5)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1358.971435546875,
+          "y": 302.2380065917969,
+          "width": 54.945068359375,
+          "height": 172.82699584960938
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "Sat",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,247)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(6)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1480.5684814453125,
+          "y": 302.2380065917969,
+          "width": 54.9449462890625,
+          "height": 172.82699584960938
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "Sun",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,247)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(7)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1602.14990234375,
+          "y": 302.2380065917969,
+          "width": 54.945068359375,
+          "height": 172.82699584960938
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "SALESGHS 6,480",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,246)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 809.3184814453125,
+          "y": 492.0480041503906,
+          "width": 93.10992431640625,
+          "height": 39.959991455078125
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "EXPENSESGHS 2,160",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,247)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1221.811767578125,
+          "y": 492.0480041503906,
+          "width": 87.194091796875,
+          "height": 39.959991455078125
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 4:1; WCAG AA requires 4.5:1.",
+        "text": "INCOMEGHS 4,320",
+        "fg": "rgb(107,122,144)",
+        "bg": "rgb(244,245,247)",
+        "ratio": 4,
+        "requiredRatio": 4.5,
+        "suggestedColor": "rgb(99,113,134)",
+        "large": false,
+        "selector": "div > section:nth-of-type(5) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(3)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1628.38916015625,
+          "y": 492.0480041503906,
+          "width": 92.017333984375,
+          "height": 39.959991455078125
+        },
+        "time": 14.605,
+        "times": [
+          14.605
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      0,
+      3.13,
+      10.15,
+      14.605,
+      22
+    ],
+    "checked": 80,
+    "passed": 44
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Adom Provisions • Demo dashboard\" (4 words) is on screen 0.04 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Adom Provisions • Demo dashboard",
+        "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 1014.62,
+          "y": 268.49,
+          "width": 194.19999999999993,
+          "height": 30.399999999999977
+        },
+        "time": 0.734,
+        "words": 4,
+        "seconds": 0.039,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 0.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 0.625,
+            "opacity": 0.24,
+            "heightPx": 33
+          },
+          {
+            "time": 0.75,
+            "opacity": 0.52,
+            "heightPx": 30
+          },
+          {
+            "time": 0.875,
+            "opacity": 0.67,
+            "heightPx": 29
+          },
+          {
+            "time": 1,
+            "opacity": 0.74,
+            "heightPx": 28
+          },
+          {
+            "time": 1.125,
+            "opacity": 0.77,
+            "heightPx": 28
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 117 text elements stay under it for 0.5 s or more, the smallest \"Total Items\" at 10 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Total Items",
+        "selector": "div.inventory-stats > div:nth-of-type(1) > small:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 845.67,
+          "y": 360,
+          "width": 73.96,
+          "height": 12.35
+        },
+        "time": 7.25,
+        "times": [
+          0.125,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          1.125,
+          3,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          3.25,
+          7,
+          7.125,
+          7.125,
+          7.125,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          7.25,
+          10.25,
+          10.5,
+          10.5,
+          10.5,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          10.625,
+          14.125,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          14.375,
+          16.875,
+          16.875,
+          16.875,
+          16.875,
+          18.625,
+          19.625
+        ],
+        "fontPx": 9.92,
+        "floorPx": 28,
+        "seconds": 3.125,
+        "elements": [
+          {
+            "selector": "div.inventory-stats > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "Total Items",
+            "fontPx": 9.92,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.inventory-stats > div:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Low Stock",
+            "fontPx": 9.92,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.inventory-stats > div:nth-of-type(3) > small:nth-of-type(1)",
+            "text": "Stock Value",
+            "fontPx": 9.92,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(1) > div:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Amount (GHS)",
+            "fontPx": 9.95,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(1) > div:nth-of-type(3) > small:nth-of-type(1)",
+            "text": "Description",
+            "fontPx": 9.95,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(1) > div:nth-of-type(4) > small:nth-of-type(1)",
+            "text": "Category",
+            "fontPx": 9.95,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(2) > div:nth-of-type(2) > small:nth-of-type(1)",
+            "text": "Amount (GHS)",
+            "fontPx": 9.95,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(2) > div:nth-of-type(3) > small:nth-of-type(1)",
+            "text": "Description",
+            "fontPx": 9.95,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(2) > div:nth-of-type(4) > small:nth-of-type(1)",
+            "text": "Category",
+            "fontPx": 9.95,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(2) > div:nth-of-type(5) > small:nth-of-type(1)",
+            "text": "Today's Income",
+            "fontPx": 9.95,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.demofinal",
+            "text": "CLEAR RECORDS FOR GHANAIAN SHOPS",
+            "fontPx": 9.97,
+            "time": 18.625,
+            "seconds": 3.375
+          },
+          {
+            "selector": "div.chart > div:nth-of-type(1)",
+            "text": "Mon",
+            "fontPx": 10.89,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.chart > div:nth-of-type(2)",
+            "text": "Tue",
+            "fontPx": 10.89,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.chart > div:nth-of-type(3)",
+            "text": "Wed",
+            "fontPx": 10.89,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.chart > div:nth-of-type(4)",
+            "text": "Thu",
+            "fontPx": 10.89,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.chart > div:nth-of-type(5)",
+            "text": "Fri",
+            "fontPx": 10.89,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.chart > div:nth-of-type(6)",
+            "text": "Sat",
+            "fontPx": 10.89,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.chart > div:nth-of-type(7)",
+            "text": "Sun",
+            "fontPx": 10.89,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.items > div:nth-of-type(2) > span:nth-of-type(3)",
+            "text": "LOW STOCK",
+            "fontPx": 10.91,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(3) > span:nth-of-type(3)",
+            "text": "LOW STOCK",
+            "fontPx": 10.91,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(4) > span:nth-of-type(3)",
+            "text": "IN STOCK",
+            "fontPx": 10.91,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(5) > span:nth-of-type(3)",
+            "text": "IN STOCK",
+            "fontPx": 10.91,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "[data-start=\"10.15\"] > div:nth-of-type(3)",
+            "text": "DEMO DATA THROUGHOUT",
+            "fontPx": 10.92,
+            "time": 10.25,
+            "seconds": 4
+          },
+          {
+            "selector": "[data-start=\"14\"] > div:nth-of-type(3)",
+            "text": "ILLUSTRATIVE REPORT & SUMMARY",
+            "fontPx": 10.94,
+            "time": 14.125,
+            "seconds": 4.625
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(3)",
+            "text": "DEMO DATA THROUGHOUT",
+            "fontPx": 10.96,
+            "time": 3,
+            "seconds": 4
+          },
+          {
+            "selector": "[data-start=\"6.8\"] > div:nth-of-type(3)",
+            "text": "DEMO DATA THROUGHOUT",
+            "fontPx": 10.98,
+            "time": 7,
+            "seconds": 3.375
+          },
+          {
+            "selector": "section[data-start=\"0\"] > div:nth-of-type(4)",
+            "text": "BUSINESS, IN FOCUS",
+            "fontPx": 11,
+            "time": 0.125,
+            "seconds": 3
+          },
+          {
+            "selector": "span.demo",
+            "text": "DEMO DATA",
+            "fontPx": 11,
+            "time": 16.875,
+            "seconds": 1.875
+          },
+          {
+            "selector": "div.insight-meta",
+            "text": "SAMPLE AI-GENERATED SUMMARY",
+            "fontPx": 11,
+            "time": 16.875,
+            "seconds": 1.875
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Today's Sales",
+            "fontPx": 11.84,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Today's Expenses",
+            "fontPx": 11.84,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(3)",
+            "text": "73% • GHS 460 to go",
+            "fontPx": 11.84,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Today's Sales",
+            "fontPx": 11.87,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Today's Expenses",
+            "fontPx": 11.87,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "div.metric.income > div:nth-of-type(1)",
+            "text": "Today's Income",
+            "fontPx": 11.87,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(3)",
+            "text": "73% • GHS 460 to go",
+            "fontPx": 11.87,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "div.range",
+            "text": "WEEKLY",
+            "fontPx": 11.88,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.report-totals > div:nth-of-type(1)",
+            "text": "SALES",
+            "fontPx": 11.88,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.report-totals > div:nth-of-type(2)",
+            "text": "EXPENSES",
+            "fontPx": 11.88,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.report-totals > div:nth-of-type(3)",
+            "text": "INCOME",
+            "fontPx": 11.88,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.items > div:nth-of-type(2) > span:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "Groceries · GHS 32.00 / unit",
+            "fontPx": 11.91,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(3) > span:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "Groceries · GHS 95.00 / bag",
+            "fontPx": 11.91,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(4) > span:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "Groceries · GHS 18.00 / unit",
+            "fontPx": 11.91,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(5) > span:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "Drinks · GHS 14.00 / unit",
+            "fontPx": 11.91,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.method > span:nth-of-type(1)",
+            "text": "Cash",
+            "fontPx": 11.94,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "span.selected",
+            "text": "MoMo",
+            "fontPx": 11.94,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.method > span:nth-of-type(3)",
+            "text": "Credit",
+            "fontPx": 11.94,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Adom Provisions • Demo dashboard",
+            "fontPx": 12.83,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Shop sale · Cash",
+            "fontPx": 12.83,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "+GHS 120.00",
+            "fontPx": 12.83,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Stock delivery · Transport",
+            "fontPx": 12.83,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "−GHS 45.00",
+            "fontPx": 12.83,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Adom Provisions • DEMO DATA",
+            "fontPx": 12.86,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Shop sale · Cash",
+            "fontPx": 12.86,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "+GHS 120.00",
+            "fontPx": 12.86,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(3) > span:nth-of-type(1)",
+            "text": "Stock delivery · Transport",
+            "fontPx": 12.86,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "−GHS 45.00",
+            "fontPx": 12.86,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(4) > span:nth-of-type(1)",
+            "text": "Household goods · MoMo",
+            "fontPx": 12.86,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(4) > span:nth-of-type(2)",
+            "text": "+GHS 86.00",
+            "fontPx": 12.86,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "div.report-head > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Weekly business activity • DEMO DATA",
+            "fontPx": 12.87,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "[data-start=\"6.8\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+            "text": "Stock on hand • DEMO DATA",
+            "fontPx": 12.9,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Daily Target",
+            "fontPx": 13.82,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "GHS 1,240 / 1,700",
+            "fontPx": 13.82,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Daily Target",
+            "fontPx": 13.85,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "GHS 1,240 / 1,700",
+            "fontPx": 13.85,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "div.items > div:nth-of-type(2) > span:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Cooking oil",
+            "fontPx": 13.89,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "3 bottles",
+            "fontPx": 13.89,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(3) > span:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Rice, 5 kg",
+            "fontPx": 13.89,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(3) > span:nth-of-type(2)",
+            "text": "4 bags",
+            "fontPx": 13.89,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(4) > span:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Bread loaf",
+            "fontPx": 13.89,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(4) > span:nth-of-type(2)",
+            "text": "18 pcs",
+            "fontPx": 13.89,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(5) > span:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Malt drink",
+            "fontPx": 13.89,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.items > div:nth-of-type(5) > span:nth-of-type(2)",
+            "text": "32 bottles",
+            "fontPx": 13.89,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "Recent Transactions",
+            "fontPx": 14.8,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(6) > div:nth-of-type(1)",
+            "text": "Recent Transactions",
+            "fontPx": 14.84,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "div.items-head",
+            "text": "Low Stock Alert",
+            "fontPx": 14.88,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.chart-title",
+            "text": "Daily Income (GHS)",
+            "fontPx": 15.84,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(1) > div:nth-of-type(6)",
+            "text": "Save Sale",
+            "fontPx": 15.92,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.save.red",
+            "text": "Save Expense",
+            "fontPx": 15.92,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.insight-head",
+            "text": "AI Insight",
+            "fontPx": 16,
+            "time": 16.875,
+            "seconds": 1.875
+          },
+          {
+            "selector": "div.report-totals > div:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "GHS 6,480",
+            "fontPx": 16.83,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.report-totals > div:nth-of-type(2) > b:nth-of-type(1)",
+            "text": "GHS 2,160",
+            "fontPx": 16.83,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.report-totals > div:nth-of-type(3) > b:nth-of-type(1)",
+            "text": "GHS 4,320",
+            "fontPx": 16.83,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(1) > div:nth-of-type(3) > strong:nth-of-type(1)",
+            "text": "Groceries · Demo entry",
+            "fontPx": 16.92,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(1) > div:nth-of-type(4) > strong:nth-of-type(1)",
+            "text": "Groceries",
+            "fontPx": 16.92,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(2) > div:nth-of-type(3) > strong:nth-of-type(1)",
+            "text": "Restock delivery",
+            "fontPx": 16.92,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(2) > div:nth-of-type(4) > strong:nth-of-type(1)",
+            "text": "Transport",
+            "fontPx": 16.92,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "[data-start=\"6.8\"] > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "02 / INVENTORY",
+            "fontPx": 16.99,
+            "time": 7.125,
+            "seconds": 3.25
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "01 / DAILY OVERVIEW",
+            "fontPx": 17,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"10.15\"] > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "03 / DAILY OPERATIONS",
+            "fontPx": 17,
+            "time": 10.5,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"14\"] > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "04 / REPORTS & AI",
+            "fontPx": 17,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.insight-copy",
+            "text": "Drinks led sales this week. Consider stocking extra before your busiest day to capture more demand.",
+            "fontPx": 17,
+            "time": 16.875,
+            "seconds": 1.875
+          },
+          {
+            "selector": "div.ledger-total",
+            "text": "Fictional demo entries net",
+            "fontPx": 17.91,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "CoreLedger",
+            "fontPx": 19.74,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "CoreLedger",
+            "fontPx": 19.79,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"6.8\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "CoreLedger",
+            "fontPx": 19.84,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "[data-start=\"6.8\"] > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Stock value · low stock",
+            "fontPx": 19.99,
+            "time": 7.125,
+            "seconds": 3.25
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "CoreLedger",
+            "fontPx": 20,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"10.15\"] > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Cash · MoMo · Credit",
+            "fontPx": 20,
+            "time": 10.5,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"14\"] > div:nth-of-type(1) > div:nth-of-type(3)",
+            "text": "Reports · AI Insight",
+            "fontPx": 20,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.inventory-stats > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "24",
+            "fontPx": 20.84,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.inventory-stats > div:nth-of-type(2) > strong:nth-of-type(1)",
+            "text": "3",
+            "fontPx": 20.84,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.inventory-stats > div:nth-of-type(3) > strong:nth-of-type(1)",
+            "text": "GHS 8,420",
+            "fontPx": 20.84,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Record Sale",
+            "fontPx": 22.89,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Record Expense",
+            "fontPx": 22.89,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.ops > div:nth-of-type(2) > div:nth-of-type(5) > strong:nth-of-type(1)",
+            "text": "GHS 860.00",
+            "fontPx": 22.89,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "[data-start=\"6.8\"] > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Keep quantities, prices and low-stock alerts close at hand.",
+            "fontPx": 22.99,
+            "time": 7.125,
+            "seconds": 3.25
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Sales, expenses and today's income — with progress toward your daily target.",
+            "fontPx": 23,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"10.15\"] > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Record a payment, log a cost, and keep the day's income in view.",
+            "fontPx": 23,
+            "time": 10.5,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"14\"] > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Weekly income, top categories and AI-generated business insights.",
+            "fontPx": 23,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.report-title",
+            "text": "Reports",
+            "fontPx": 23.76,
+            "time": 14.375,
+            "seconds": 4.375
+          },
+          {
+            "selector": "div.ledger-total > strong:nth-of-type(1)",
+            "text": "+GHS 177.00",
+            "fontPx": 23.88,
+            "time": 10.625,
+            "seconds": 3.625
+          },
+          {
+            "selector": "div.hero-screen > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Good morning",
+            "fontPx": 24.67,
+            "time": 0.75,
+            "seconds": 2.375
+          },
+          {
+            "selector": "[data-start=\"2.85\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Good morning",
+            "fontPx": 24.74,
+            "time": 3.25,
+            "seconds": 3.75
+          },
+          {
+            "selector": "[data-start=\"6.8\"] > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Inventory",
+            "fontPx": 24.81,
+            "time": 7.25,
+            "seconds": 3.125
+          },
+          {
+            "selector": "div.hero-tag",
+            "text": "Stronger business. Brighter future.",
+            "fontPx": 25,
+            "time": 1.125,
+            "seconds": 2
+          },
+          {
+            "selector": "div.lastline",
+            "text": "Stronger business. Brighter future.",
+            "fontPx": 25,
+            "time": 19.625,
+            "seconds": 2.375
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 176
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

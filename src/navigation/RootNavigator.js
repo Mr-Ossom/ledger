@@ -10,6 +10,8 @@ import AddSaleScreen from '../screens/AddSale';
 import AddExpenseScreen from '../screens/AddExpense';
 import ProfileScreen from '../screens/Profile';
 import SettingsScreen from '../screens/Settings';
+import AppTour from '../screens/AppTour';
+import HelpScreen from '../screens/Help';
 import { COLORS } from '../constants';
 
 const Stack = createNativeStackNavigator();
@@ -45,6 +47,8 @@ export default function RootNavigator({ initialRoute }) {
         })}
       />
       <Stack.Screen name="Main" component={BottomTabNavigator} options={{ headerShown: false }} />
+      <Stack.Screen name="AppTour" component={AppTour} options={{ title: 'App Tour', headerBackVisible: false, gestureEnabled: false }} />
+      <Stack.Screen name="Help" component={HelpScreen} options={{ title: 'Help & Support' }} />
       <Stack.Screen name="AddSale" component={AddSaleScreen} options={{ title: 'Record Sale', presentation: 'modal' }} />
       <Stack.Screen name="AddExpense" component={AddExpenseScreen} options={{ title: 'Record Expense', presentation: 'modal' }} />
       <Stack.Screen

@@ -1,0 +1,667 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 6,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 4 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mobile\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "missing_data_no_timeline",
+        "severity": "warning",
+        "message": "This composition has no `window.__timelines` registration but is missing `data-no-timeline`. The producer polls for timeline registration for up to 45 seconds before timing out, adding 45 s to every render.",
+        "selector": "#root",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mobile\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `data-no-timeline` to the root element to skip the poll: `<div data-composition-id=\"...\" data-no-timeline ...>`."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"sale\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sale",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mobile\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"sale\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"ledger\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#ledger",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mobile\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"ledger\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"expense\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#expense",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mobile\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"expense\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"outro\"> is a timeline element that contains nested <div id=\"brand\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#outro",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mobile\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"outro\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#sale > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 235.3,
+          "y": 236,
+          "width": 609.4,
+          "height": 91
+        },
+        "time": 0.833,
+        "rect": {
+          "left": 235.3,
+          "top": 236,
+          "right": 844.7,
+          "bottom": 327,
+          "width": 609.4,
+          "height": 91
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Try your first sale.",
+        "message": "<h1> \"Try your first sale.\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.833,
+        "lastSeen": 2.5,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          0.833,
+          2.5
+        ]
+      },
+      {
+        "selector": "#sale > div:nth-of-type(1) > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 370.66,
+          "y": 1509.5,
+          "width": 338.67,
+          "height": 35
+        },
+        "time": 0.833,
+        "rect": {
+          "left": 370.66,
+          "top": 1509.5,
+          "right": 709.33,
+          "bottom": 1544.5,
+          "width": 338.67,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CoreLedger app preview",
+        "message": "<p> \"CoreLedger app preview\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 0.833,
+        "lastSeen": 2.5,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          0.833,
+          2.5
+        ]
+      },
+      {
+        "selector": "#ledger > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 211.16,
+          "y": 239.71,
+          "width": 657.67,
+          "height": 91
+        },
+        "time": 4.167,
+        "rect": {
+          "left": 211.16,
+          "top": 239.71,
+          "right": 868.83,
+          "bottom": 330.71,
+          "width": 657.67,
+          "height": 91
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "See it in the Ledger.",
+        "message": "<h1> \"See it in the Ledger.\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.167,
+        "lastSeen": 7.5,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          4.167,
+          5.833,
+          7.5
+        ]
+      },
+      {
+        "selector": "#ledger > div:nth-of-type(1) > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 454.95,
+          "y": 1513.21,
+          "width": 170.1,
+          "height": 35
+        },
+        "time": 4.167,
+        "rect": {
+          "left": 454.95,
+          "top": 1513.21,
+          "right": 625.05,
+          "bottom": 1548.21,
+          "width": 170.1,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Sample data",
+        "message": "<p> \"Sample data\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 4.167,
+        "lastSeen": 7.5,
+        "occurrences": 3,
+        "heldMs": 0,
+        "times": [
+          4.167,
+          5.833,
+          7.5
+        ]
+      },
+      {
+        "selector": "#expense > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 188.45,
+          "y": 236,
+          "width": 703.08,
+          "height": 91
+        },
+        "time": 9.167,
+        "rect": {
+          "left": 188.45,
+          "top": 236,
+          "right": 891.53,
+          "bottom": 327,
+          "width": 703.08,
+          "height": 91
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Practise an expense.",
+        "message": "<h1> \"Practise an expense.\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.167,
+        "lastSeen": 10.833,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          9.167,
+          10.833
+        ]
+      },
+      {
+        "selector": "#expense > div:nth-of-type(1) > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 454.95,
+          "y": 1509.5,
+          "width": 170.1,
+          "height": 35
+        },
+        "time": 9.167,
+        "rect": {
+          "left": 454.95,
+          "top": 1509.5,
+          "right": 625.05,
+          "bottom": 1544.5,
+          "width": 170.1,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Sample data",
+        "message": "<p> \"Sample data\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9.167,
+        "lastSeen": 10.833,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          9.167,
+          10.833
+        ]
+      },
+      {
+        "selector": "#brand > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 185.67,
+          "y": 797.94,
+          "width": 708.66,
+          "height": 132.95
+        },
+        "time": 12.5,
+        "rect": {
+          "left": 185.67,
+          "top": 797.94,
+          "right": 894.33,
+          "bottom": 930.89,
+          "width": 708.66,
+          "height": 132.95
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Practise first. Keep your real books clean.",
+        "message": "<p> \"Practise first. Keep your real books clean.\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.5,
+        "lastSeen": 14.967,
+        "occurrences": 3,
+        "heldMs": 800.0000000000007,
+        "times": [
+          12.5,
+          14.167,
+          14.967
+        ]
+      },
+      {
+        "selector": "#brand > p:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 292.69,
+          "y": 996.84,
+          "width": 494.62,
+          "height": 35
+        },
+        "time": 12.5,
+        "rect": {
+          "left": 292.69,
+          "top": 996.84,
+          "right": 787.31,
+          "bottom": 1031.84,
+          "width": 494.62,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Replay the tour from Help & Support",
+        "message": "<p> \"Replay the tour from Help & Support\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.5,
+        "lastSeen": 14.967,
+        "occurrences": 3,
+        "heldMs": 800.0000000000007,
+        "times": [
+          12.5,
+          14.167,
+          14.967
+        ]
+      }
+    ],
+    "duration": 15,
+    "samples": [
+      0.833,
+      2.5,
+      4.167,
+      5.833,
+      7.5,
+      9.167,
+      10.833,
+      12.5,
+      14.167,
+      14.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.833,
+      4.167,
+      7.5,
+      10.833,
+      14.167
+    ],
+    "checked": 56,
+    "passed": 56
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.88 s (0.00–3.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "seconds": 3.875,
+        "floorSeconds": 3,
+        "until": 3.875
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 15 text elements stay under it for 0.5 s or more, the smallest \"Cash sale\" at 23 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "Cash sale",
+        "selector": "div.entry > div:nth-of-type(1) > small:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 322,
+          "y": 1016.83,
+          "width": 105.97,
+          "height": 28
+        },
+        "time": 4.125,
+        "times": [
+          0,
+          0,
+          0,
+          4.125,
+          4.125,
+          4.125,
+          4.125,
+          4.125,
+          4.125,
+          4.125,
+          4.125,
+          8.125,
+          8.125,
+          8.125,
+          8.125
+        ],
+        "fontPx": 23,
+        "floorPx": 28,
+        "seconds": 3.875,
+        "elements": [
+          {
+            "selector": "div.entry > div:nth-of-type(1) > small:nth-of-type(1)",
+            "text": "Cash sale",
+            "fontPx": 23,
+            "time": 4.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "div.tabs > b:nth-of-type(1)",
+            "text": "All",
+            "fontPx": 25,
+            "time": 4.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "div.tabs > span:nth-of-type(1)",
+            "text": "Sales",
+            "fontPx": 25,
+            "time": 4.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "div.tabs > span:nth-of-type(2)",
+            "text": "Expenses",
+            "fontPx": 25,
+            "time": 4.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#sale > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "Practice mode · 1 of 4",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 4
+          },
+          {
+            "selector": "#sale > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Skip tour",
+            "fontPx": 26,
+            "time": 0,
+            "seconds": 4
+          },
+          {
+            "selector": "#ledger > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "Practice mode · 2 of 4",
+            "fontPx": 26,
+            "time": 4.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#ledger > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Skip tour",
+            "fontPx": 26,
+            "time": 4.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#expense > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "Practice mode · 3 of 4",
+            "fontPx": 26,
+            "time": 8.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#expense > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Skip tour",
+            "fontPx": 26,
+            "time": 8.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "div.panel > label:nth-of-type(1)",
+            "text": "Sale amount (GHS)",
+            "fontPx": 27,
+            "time": 0,
+            "seconds": 4
+          },
+          {
+            "selector": "#ledger > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1)",
+            "text": "Bread and Milo",
+            "fontPx": 27,
+            "time": 4.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#ledger > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > b:nth-of-type(1)",
+            "text": "GH₵ 35.00",
+            "fontPx": 27,
+            "time": 4.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#expense > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "Transport",
+            "fontPx": 27,
+            "time": 8.125,
+            "seconds": 3.875
+          },
+          {
+            "selector": "#expense > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > b:nth-of-type(1)",
+            "text": "GH₵ 12.00",
+            "fontPx": 27,
+            "time": 8.125,
+            "seconds": 3.875
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.50 s (4.38–7.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 4.375,
+        "seconds": 3.5,
+        "floorSeconds": 3,
+        "until": 7.875
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.50 s (8.38–11.88 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 8.375,
+        "seconds": 3.5,
+        "floorSeconds": 3,
+        "until": 11.875
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 120
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

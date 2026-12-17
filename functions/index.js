@@ -165,3 +165,6 @@ exports.momoWebhook = onRequest(
     res.status(200).send('OK');
   },
 );
+
+const { createDashboard, onCall } = require('./developerDashboard');
+exports.developerDashboard = onCall({ maxInstances: 2 }, createDashboard(admin.auth()));

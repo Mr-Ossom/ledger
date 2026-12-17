@@ -186,7 +186,7 @@ This collection is written by the legacy Express backend and read by the legacy 
 
 ## Getting started
 
-### Prerequisites
+### Prerequisites  
 
 - Node.js 20 or newer
 - npm

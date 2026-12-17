@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>CoreLedger Mobile Tour</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920">
+  <section id="sale" class="clip shot" data-start="0" data-duration="4" data-track-index="0">
+    <div class="beat">
+      <h1>Try your first sale.</h1>
+      <article class="phone">
+        <div class="screen">
+          <header>App Tour</header>
+          <div class="app">
+            <div class="step"><b>Practice mode · 1 of 4</b><span>Skip tour</span></div>
+            <h2>Record a<br>sample sale</h2>
+            <p>Sample entries stay in this tour.</p>
+            <div class="panel">
+              <strong>Bread and Milo</strong>
+              <p>Cash sale</p>
+              <label>Sale amount (GHS)</label>
+              <div class="input">35.00</div>
+            </div>
+            <div class="button">Save sample sale</div>
+          </div>
+        </div>
+      </article>
+      <p class="note">CoreLedger mobile preview</p>
+    </div>
+  </section>
+  <section id="ledger" class="clip shot" data-start="4" data-duration="4" data-track-index="0">
+    <div class="beat">
+      <h1>See it in the Ledger.</h1>
+      <article class="phone">
+        <div class="screen">
+          <header>App Tour</header>
+          <div class="app">
+            <div class="step"><b>Practice mode · 2 of 4</b><span>Skip tour</span></div>
+            <h2>Find it in<br>the Ledger</h2>
+            <p>Try filtering by transaction type.</p>
+            <div class="panel">
+              <strong>Sample Ledger</strong>
+              <div class="tabs"><b>All</b><span>Sales</span><span>Expenses</span></div>
+              <div class="entry"><div>Bread and Milo<small>Cash sale</small></div><b>GH₵ 35.00</b></div>
+            </div>
+            <div class="button">Continue</div>
+          </div>
+        </div>
+      </article>
+      <p class="note">Sample data</p>
+    </div>
+  </section>
+  <section id="expense" class="clip shot" data-start="8" data-duration="4" data-track-index="0">
+    <div class="beat">
+      <h1>Practise an expense.</h1>
+      <article class="phone">
+        <div class="screen">
+          <header>App Tour</header>
+          <div class="app">
+            <div class="step"><b>Practice mode · 3 of 4</b><span>Skip tour</span></div>
+            <h2>Record a<br>sample expense</h2>
+            <p>Practise saving this delivery cost.</p>
+            <div class="panel">
+              <strong>Delivery</strong>
+              <div class="entry"><div>Transport</div><b>GH₵ 12.00</b></div>
+            </div>
+            <div class="button">Save sample expense</div>
+          </div>
+        </div>
+      </article>
+      <p class="note">Sample data</p>
+    </div>
+  </section>
+  <section id="outro" class="clip shot end" data-start="12" data-duration="3" data-track-index="0">
+    <div id="brand" class="beat">
+      <img src="assets/icon.png" alt="">
+      <h1>CoreLedger</h1>
+      <p>Practise first.<br>Keep your real books clean.</p>
+      <div class="rule"></div>
+      <p class="note">Replay the tour from Help &amp; Support</p>
+    </div>
+  </section>
+  <audio id="soundtrack" class="clip" data-start="0" data-duration="15" data-track-index="1" data-volume="0.34" data-fade-in="0.3" data-fade-out="1.1" src="assets/music.mp3"></audio>
+</main>
+<script>
+const shots = Array.from(document.querySelectorAll('.shot'), shot => ({
+  beat: shot.querySelector('.beat'),
+  button: shot.querySelector('.button'),
+  start: Number(shot.dataset.start),
+  duration: Number(shot.dataset.duration),
+}));
+function renderAt(time) {
+  for (const { beat, button, start, duration } of shots) {
+    const elapsed = time - start;
+    const active = elapsed >= 0 && elapsed < duration;
+    const progress = start === 0 ? 1 : Math.max(0, Math.min(1, elapsed / 0.34));
+    const ease = 1 - (1 - progress) ** 3;
+    beat.style.opacity = active ? String(ease) : '0';
+    beat.style.transform = 'translateY(' + ((1 - ease) * 28).toFixed(2) + 'px)';
+    if (button) {
+      const tap = Math.max(0, 1 - Math.abs(elapsed - 3.28) / 0.17);
+      button.style.transform = 'scale(' + (1 - 0.035 * tap).toFixed(3) + ')';
+      button.style.backgroundColor = tap > 0.15 ? '#f2c76b' : '';
+    }
+  }
+}
+window.addEventListener('hf-seek', event => renderAt(event.detail.time));
+window.__timelines = window.__timelines || {};
+window.__timelines.main = { duration: () => 15, pause() { return this; }, seek(time) { renderAt(time); return this; } };
+renderAt(0);
+</script>
+</body>
+</html>

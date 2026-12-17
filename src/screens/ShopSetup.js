@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { View, Text, TextInput, TouchableOpacity, StyleSheet, ScrollView, Alert } from 'react-native';
 import Select from '../components/Select';
 import { COLORS, STRINGS, SHOP_CATEGORIES } from '../constants';
-import { clearAll, updateShop, initDatabase } from '../database';
+import { updateShop, initDatabase } from '../database';
 import { useAuth } from '../context/AuthContext';
 
 const t = STRINGS.en;
@@ -13,19 +13,23 @@ export default function ShopSetupScreen({ navigation, route }) {
   const [category, setCategory] = useState('Provisions');
   const [dailyTarget, setDailyTarget] = useState('500');
   const [phone, setPhone] = useState(route.params?.phone || '');
+  const [saving, setSaving] = useState(false);
   const targetVal = parseFloat(dailyTarget);
   const targetIsValid = !isNaN(targetVal) && targetVal > 0;
   const isValid = name.trim().length > 0;
 
   const save = async () => {
     if (!name.trim()) { Alert.alert('Shop name required'); return; }
+    if (saving) return;
+    setSaving(true);
     try {
       await initDatabase();
       await updateShop({ name: name.trim(), category, phone, daily_target: targetIsValid ? targetVal : 500 });
       await completeOnboarding();
-      navigation.replace('Main');
+      navigation.replace('AppTour', { afterSetup: true });
     } catch (err) {
       Alert.alert('Firebase Error', err?.message || 'Failed to save shop to database. Please check your Firestore rules in Firebase Console.');
+      setSaving(false);
     }
   };
 
@@ -48,7 +52,7 @@ export default function ShopSetupScreen({ navigation, route }) {
         <Text style={styles.label}>{t.phone}</Text>
         <TextInput value={phone} onChangeText={setPhone} placeholder="024 123 4567" keyboardType="phone-pad" style={styles.input} placeholderTextColor={COLORS.muted} />
 
-        <TouchableOpacity style={[styles.primary, !isValid && styles.primaryDisabled]} onPress={save} disabled={!isValid}><Text style={styles.primaryText}>{t.saveAndContinue}</Text></TouchableOpacity>
+        <TouchableOpacity style={[styles.primary, (!isValid || saving) && styles.primaryDisabled]} onPress={save} disabled={!isValid || saving}><Text style={styles.primaryText}>{saving ? 'Saving…' : t.saveAndContinue}</Text></TouchableOpacity>
         {!isValid && <Text style={styles.disabledHint}>Enter a shop name to continue</Text>}
       </View>
     </ScrollView>

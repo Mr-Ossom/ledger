@@ -1,15 +1,25 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // App data (unchanged behaviour): any authenticated user can read/write
-    match /shops/{shopId} {
-      allow read, write: if request.auth != null;
+    match /accounts/{uid}/termsAcceptances/{version} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow create: if request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['version', 'acceptedAt'])
+        && request.resource.data.version == version
+        && request.resource.data.acceptedAt == request.time;
     }
-    match /transactions/{txId} {
-      allow read, write: if request.auth != null;
+    function owns(data) {
+      return request.auth != null && request.auth.uid == data.ownerId;
     }
-    match /inventory/{itemId} {
-      allow read, write: if request.auth != null;
+
+    match /{collection}/{documentId} {
+      function isBusinessCollection() {
+        return collection in ['shops', 'transactions', 'inventory'];
+      }
+      allow read, delete: if isBusinessCollection() && owns(resource.data);
+      allow create: if isBusinessCollection() && owns(request.resource.data);
+      allow update: if isBusinessCollection()
+        && owns(resource.data) && owns(request.resource.data);
     }
     // Payments: owner may read; only the backend service account writes
     match /payments/{paymentId} {

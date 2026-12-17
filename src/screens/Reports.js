@@ -41,7 +41,7 @@ export default function ReportsScreen() {
 
   const load = useCallback(async () => {
     setWeekly(await getDailyProfit(7));
-    setMonthly((await getDailyProfit(30)).slice(-7));
+    setMonthly(await getDailyProfit(30));
     setTopCats(await getTopCategories());
     try { const ins = await generateInsight(await getTransactions({})); setInsight(ins); } catch {}
   }, []);

@@ -23,6 +23,7 @@
     "expo-sqlite": "~58.0.14",
     "expo-status-bar": "~58.0.4",
     "firebase": "^12.18.0",
+    "firebase-admin": "^14.5.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-native": "0.88.0",
@@ -41,7 +42,9 @@
     "start": "expo start",
     "android": "expo start --android",
     "ios": "expo start --ios",
-    "web": "expo start --web"
+    "web": "expo start --web",
+    "test:server": "node --test tests/server.test.cjs",
+    "test:app": "node --test tests/app.test.cjs"
   },
   "private": true,
   "devDependencies": {

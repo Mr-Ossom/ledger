@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CoreLedger Developer Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+<script type="module" src="dashboard.js"></script>
+</head>
+<body>
+<header><a class="brand" href="/"> <span aria-hidden="true">CL</span> CoreLedger</a><button id="sign-out" hidden>Sign out</button></header>
+<main>
+  <h1>Developer dashboard</h1>
+  <p class="lead">Monitor CoreLedger signups and account activity.</p>
+  <section class="panel sign-in" id="login">
+    <h2>Developer sign-in</h2>
+    <form id="login-form">
+      <label>Account email<input type="email" name="email" autocomplete="username" required></label>
+      <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+      <button type="submit">Sign in</button>
+    </form>
+  </section>
+  <p id="status" role="status" aria-live="polite"></p>
+  <div id="dashboard" hidden>
+    <div id="metrics" class="metrics"></div>
+    <section class="panel">
+      <div class="panel-head"><h2>Daily signups</h2><span id="date-range"></span></div>
+      <div id="chart" class="chart" role="list" aria-label="Daily signups in UTC"></div>
+    </section>
+    <section class="panel">
+      <div class="panel-head users"><div><h2>Accounts</h2><p id="result-count"></p></div>
+      <form id="search-form"><label for="search">Search by email</label><div class="controls"><input id="search" type="search" maxlength="254" placeholder="name@example.com"><button>Search</button></div></form>
+      </div>
+      <div class="table-wrap"><table><thead><tr><th scope="col">Email</th><th scope="col">Signed up</th><th scope="col">Last sign-in</th><th scope="col">Email verification</th><th scope="col">Account status</th></tr></thead><tbody id="accounts"></tbody></table></div>
+      <div class="pager"><button id="previous">Previous</button><span id="pages"></span><button id="next">Next</button></div>
+    </section>
+    <div class="controls refresh"><button id="refresh">Refresh dashboard</button><span id="updated"></span></div>
+  </div>
+</main>
+</body>
+</html>

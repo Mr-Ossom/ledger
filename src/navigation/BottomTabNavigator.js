@@ -121,14 +121,6 @@ function MenuDrawer({ navigation }) {
     );
   };
 
-  const handleHelp = () => {
-    close();
-    Alert.alert(
-      'Help & Support',
-      'Need assistance with CoreLedger?\n\n• Record sales using voice or manual input\n• Direct Ghana MoMo prompt integration\n• Inventory tracking with low-stock alerts\n• Cloud backup & CSV export in Settings\n\nContact: support@coreledger.app'
-    );
-  };
-
   const handleLogout = () => {
     close();
     Alert.alert('Log Out', 'Are you sure you want to log out of your account?', [
@@ -241,13 +233,13 @@ function MenuDrawer({ navigation }) {
                 <Ionicons name="chevron-forward" size={16} color="rgba(255,255,255,0.4)" />
               </TouchableOpacity>
 
-              <TouchableOpacity style={styles.drawerItem} onPress={handleHelp} activeOpacity={0.7}>
+              <TouchableOpacity style={styles.drawerItem} onPress={() => handleNav('Help')} activeOpacity={0.7}>
                 <View style={[styles.iconWrap, { backgroundColor: 'rgba(59, 130, 246, 0.2)' }]}>
                   <Ionicons name="help-circle-outline" size={18} color="#93C5FD" />
                 </View>
                 <View style={{ flex: 1 }}>
                   <Text style={styles.drawerItemText}>Help & Support</Text>
-                  <Text style={styles.drawerItemSub}>FAQ and customer support</Text>
+                  <Text style={styles.drawerItemSub}>App tour and customer support</Text>
                 </View>
                 <Ionicons name="chevron-forward" size={16} color="rgba(255,255,255,0.4)" />
               </TouchableOpacity>

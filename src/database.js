@@ -141,14 +141,14 @@ export async function getTransactions({ type, search, dateFilter } = {}) {
   const uid = await getAuthUid();
   if (uid && isFirebaseConfigured()) {
     try {
-      const q = query(collection(db, 'transactions'), where('ownerId', '==', uid), limit(200));
+      const q = query(collection(db, 'transactions'), where('ownerId', '==', uid));
       const snap = await getDocs(q);
       let arr = snap.docs.map(d => {
         const v = d.data();
         return {
           id: d.id,
           shop_id: v.shopId,
-          type: v.type,
+          type: v.type || 'expense',
           amount: v.amount,
           description: v.description,
           category: v.category,

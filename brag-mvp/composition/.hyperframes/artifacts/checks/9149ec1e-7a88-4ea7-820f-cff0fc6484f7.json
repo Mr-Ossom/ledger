@@ -1,0 +1,576 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mvp\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"home\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#home",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mvp\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"home\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"sales\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#sales",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mvp\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"sales\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"ledger\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#ledger",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mvp\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"ledger\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"stock\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#stock",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mvp\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"stock\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"reports\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#reports",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mvp\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"reports\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"outro\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#outro",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\David\\ledger\\brag-mvp\\composition\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"outro\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 11,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#home > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 165.66,
+          "y": 260,
+          "width": 748.68,
+          "height": 84
+        },
+        "time": 1,
+        "rect": {
+          "left": 165.66,
+          "top": 260,
+          "right": 914.34,
+          "bottom": 344,
+          "width": 748.68,
+          "height": 84
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "See how today is going.",
+        "message": "<h1> \"See how today is going.\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1,
+        "lastSeen": 1,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1
+        ]
+      },
+      {
+        "selector": "#home > div:nth-of-type(1) > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 335.56,
+          "y": 1638,
+          "width": 408.88,
+          "height": 35
+        },
+        "time": 1,
+        "rect": {
+          "left": 335.56,
+          "top": 1638,
+          "right": 744.44,
+          "bottom": 1673,
+          "width": 408.88,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CoreLedger MVP · Demo data",
+        "message": "<p> \"CoreLedger MVP · Demo data\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1,
+        "lastSeen": 1,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1
+        ]
+      },
+      {
+        "selector": "#sales > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 234.59,
+          "y": 278,
+          "width": 610.8,
+          "height": 84
+        },
+        "time": 3,
+        "rect": {
+          "left": 234.59,
+          "top": 278,
+          "right": 845.39,
+          "bottom": 362,
+          "width": 610.8,
+          "height": 84
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Record a cash sale.",
+        "message": "<h1> \"Record a cash sale.\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3,
+        "lastSeen": 5,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          3,
+          5
+        ]
+      },
+      {
+        "selector": "#sales > div:nth-of-type(1) > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 335.56,
+          "y": 1656,
+          "width": 408.88,
+          "height": 35
+        },
+        "time": 3,
+        "rect": {
+          "left": 335.56,
+          "top": 1656,
+          "right": 744.44,
+          "bottom": 1691,
+          "width": 408.88,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CoreLedger MVP · Demo data",
+        "message": "<p> \"CoreLedger MVP · Demo data\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3,
+        "lastSeen": 5,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          3,
+          5
+        ]
+      },
+      {
+        "selector": "#ledger > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 231.78,
+          "y": 260,
+          "width": 616.44,
+          "height": 84
+        },
+        "time": 7,
+        "rect": {
+          "left": 231.78,
+          "top": 260,
+          "right": 848.22,
+          "bottom": 344,
+          "width": 616.44,
+          "height": 84
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "See it in the Ledger.",
+        "message": "<h1> \"See it in the Ledger.\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7,
+        "lastSeen": 7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7
+        ]
+      },
+      {
+        "selector": "#ledger > div:nth-of-type(1) > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 335.56,
+          "y": 1638,
+          "width": 408.88,
+          "height": 35
+        },
+        "time": 7,
+        "rect": {
+          "left": 335.56,
+          "top": 1638,
+          "right": 744.44,
+          "bottom": 1673,
+          "width": 408.88,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CoreLedger MVP · Demo data",
+        "message": "<p> \"CoreLedger MVP · Demo data\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 7,
+        "lastSeen": 7,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          7
+        ]
+      },
+      {
+        "selector": "#stock > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 296.72,
+          "y": 278,
+          "width": 486.55,
+          "height": 84
+        },
+        "time": 9,
+        "rect": {
+          "left": 296.72,
+          "top": 278,
+          "right": 783.27,
+          "bottom": 362,
+          "width": 486.55,
+          "height": 84
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Spot low stock.",
+        "message": "<h1> \"Spot low stock.\" is outside the safe area: YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9,
+        "lastSeen": 11,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          9,
+          11
+        ]
+      },
+      {
+        "selector": "#stock > div:nth-of-type(1) > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 335.56,
+          "y": 1656,
+          "width": 408.88,
+          "height": 35
+        },
+        "time": 9,
+        "rect": {
+          "left": 335.56,
+          "top": 1656,
+          "right": 744.44,
+          "bottom": 1691,
+          "width": 408.88,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CoreLedger MVP · Demo data",
+        "message": "<p> \"CoreLedger MVP · Demo data\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 9,
+        "lastSeen": 11,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          9,
+          11
+        ]
+      },
+      {
+        "selector": "#reports > div:nth-of-type(1) > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 261.88,
+          "y": 260,
+          "width": 556.23,
+          "height": 84
+        },
+        "time": 13,
+        "rect": {
+          "left": 261.88,
+          "top": 260,
+          "right": 818.11,
+          "bottom": 344,
+          "width": 556.23,
+          "height": 84
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Review the week.",
+        "message": "<h1> \"Review the week.\" is outside the safe area: Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13,
+        "lastSeen": 15,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          13,
+          15
+        ]
+      },
+      {
+        "selector": "#reports > div:nth-of-type(1) > p:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 335.56,
+          "y": 1638,
+          "width": 408.88,
+          "height": 35
+        },
+        "time": 13,
+        "rect": {
+          "left": 335.56,
+          "top": 1638,
+          "right": 744.44,
+          "bottom": 1673,
+          "width": 408.88,
+          "height": 35
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CoreLedger MVP · Demo data",
+        "message": "<p> \"CoreLedger MVP · Demo data\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 13,
+        "lastSeen": 15,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          13,
+          15
+        ]
+      },
+      {
+        "selector": "div.surface.end > h1:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 273.19,
+          "y": 756,
+          "width": 533.62,
+          "height": 116
+        },
+        "time": 17,
+        "rect": {
+          "left": 273.19,
+          "top": 756,
+          "right": 806.81,
+          "bottom": 872,
+          "width": 533.62,
+          "height": 116
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "CoreLedger",
+        "message": "<h1> \"CoreLedger\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17,
+        "lastSeen": 17.967,
+        "occurrences": 2,
+        "heldMs": 966.9999999999987,
+        "times": [
+          17,
+          17.967
+        ]
+      }
+    ],
+    "duration": 18,
+    "samples": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      17.967
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 11,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      1,
+      5,
+      9,
+      13,
+      17
+    ],
+    "checked": 10,
+    "passed": 10
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 144
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

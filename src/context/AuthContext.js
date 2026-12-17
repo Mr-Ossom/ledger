@@ -22,10 +22,20 @@ export function AuthProvider({ children }) {
   }, []);
 
   useEffect(() => {
-    refresh().finally(() => setReady(true));
-    if (!isFirebaseConfigured() || !auth) return;
-    const unsub = onAuthStateChanged(auth, (u) => setUser(u || null));
-    return () => unsub();
+    let active = true;
+    const storageReady = refresh();
+    if (!isFirebaseConfigured() || !auth) {
+      storageReady.then(() => { if (active) setReady(true); });
+      return () => { active = false; };
+    }
+    const unsubscribe = onAuthStateChanged(auth, (u) => {
+      storageReady.then(() => {
+        if (!active) return;
+        setUser(u || null);
+        setReady(true);
+      });
+    });
+    return () => { active = false; unsubscribe(); };
   }, [refresh]);
 
   const completeOnboarding = useCallback(async () => {
@@ -34,10 +44,13 @@ export function AuthProvider({ children }) {
     setHasOnboardedState(true);
   }, []);
 
-  const completeLogin = useCallback(async () => {
+  const completeLogin = useCallback(async (demoEmail) => {
     await setHasOnboarded(true);
     setHasOnboardedState(true);
     setHasCompletedOnboardingState(true);
+    if (!isFirebaseConfigured() && demoEmail) {
+      setUser({ uid: demoEmail, email: demoEmail });
+    }
   }, []);
 
   const signOut = useCallback(async () => {

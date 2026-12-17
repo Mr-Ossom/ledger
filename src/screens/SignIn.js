@@ -4,7 +4,6 @@ import { COLORS, STRINGS } from '../constants';
 import { useAuth } from '../context/AuthContext';
 import { auth, isFirebaseConfigured } from '../lib/firebase';
 import { createUserWithEmailAndPassword, signInWithEmailAndPassword, sendPasswordResetEmail } from 'firebase/auth';
-import { getShop } from '../database';
 
 const t = STRINGS.en;
 
@@ -30,35 +29,21 @@ export default function SignInScreen({ navigation }) {
     if (mode === 'signUp' && password !== confirmPassword) { Alert.alert('Passwords do not match', 'Confirm password must match password'); return; }
     if (!isFirebaseConfigured() || !auth) {
       setLoading(true);
-      setTimeout(async () => {
-        await completeLogin();
+      try {
+        await completeLogin(email.trim().toLowerCase());
+      } finally {
         setLoading(false);
-        if (mode === 'signUp') {
-          navigation.replace('ShopSetup');
-        } else {
-          const shop = await getShop();
-          if (shop && shop.id) navigation.replace('Main');
-          else navigation.replace('ShopSetup');
-        }
-      }, 600);
+      }
       return;
     }
     setLoading(true);
     try {
       if (mode === 'signUp') {
         await createUserWithEmailAndPassword(auth, email.trim().toLowerCase(), password);
-        await completeLogin();
-        navigation.replace('ShopSetup');
       } else {
         await signInWithEmailAndPassword(auth, email.trim().toLowerCase(), password);
-        await completeLogin();
-        const shop = await getShop();
-        if (shop && shop.id) {
-          navigation.replace('Main');
-        } else {
-          navigation.replace('ShopSetup');
-        }
       }
+      await completeLogin();
     } catch (e) {
       let msg = e.message;
       if (e.code === 'auth/email-already-in-use') msg = 'Email already in use. Try Sign In.';

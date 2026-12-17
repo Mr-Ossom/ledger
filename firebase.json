@@ -1,0 +1,37 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "functions": {
+    "source": "functions"
+  },
+  "hosting": [
+    {
+      "site": "coreledger-e78c7-terms",
+      "public": "public",
+      "ignore": ["**/.*", "**/node_modules/**"],
+      "redirects": [
+        { "source": "/", "destination": "/terms.html", "type": 302 }
+      ]
+    },
+    {
+      "site": "coreledger-e78c7",
+      "public": "dist",
+      "ignore": ["**/.*"]
+    },
+    {
+      "site": "coreledger-e78c7-developers",
+      "public": "developer-dashboard",
+      "ignore": ["**/.*"],
+      "headers": [
+        {
+          "source": "**",
+          "headers": [
+            { "key": "Referrer-Policy", "value": "no-referrer" },
+            { "key": "X-Frame-Options", "value": "DENY" }
+          ]
+        }
+      ]
+    }
+  ]
+}
